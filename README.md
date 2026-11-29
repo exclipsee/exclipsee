@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:E100FF,100:FF416C&height=180&section=header&text=Volodymyr%20Minutin&fontSize=45&fontColor=FFFFFF&animation=fadeIn" alt="Volodymyr Minutin" />
+  <img src="./assets/winter-header.svg" width="100%" alt="Volodymyr Minutin - animated winter banner with falling snow" />
 
   <h2>Software Engineer in progress | Cloud-minded | Defense sector experience</h2>
 
@@ -58,5 +58,5 @@ At my current workplace, I also contribute in a consulting capacity where this d
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF416C,50:E100FF,100:7F00FF&height=90&section=footer&animation=fadeIn" alt="footer" />
+  <img src="./assets/winter-footer.svg" width="100%" alt="Snowy footer" />
 </div>
