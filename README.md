@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="./assets/winter-header.svg" width="100%" alt="Volodymyr Minutin - animated winter banner with falling snow" />
+  <img src="./assets/winter-header.svg" width="100%" alt="Volodymyr Minutin - animated winter banner with falling snowflakes" />
 
-  <h2>Software Engineer in progress | Cloud-minded | Defense sector experience</h2>
+  <h3>IT System Administrator moving into software engineering · I build tools that fix real operational problems</h3>
 
   <p>
     <a href="https://github.com/exclipsee"><img src="https://img.shields.io/badge/Focus-Software%20Engineering-203A43?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Focus: Software Engineering" /></a>
@@ -12,39 +12,59 @@
 
 ## About me
 
-I am an IT professional moving deliberately toward software engineering, with a practical infrastructure background and a growing focus on cloud engineering. I enjoy understanding how systems work end to end: writing useful automation, improving developer workflows, and building reliable services that are easy to operate.
+I'm an IT System Administrator at P3 Group, and I'm moving into software engineering. My background is in infrastructure, so I like to see how a system works from end to end. Most of what I build starts as a problem I ran into at work and ended up solving with code.
 
-Currently, I work as an IT System Administrator at P3 Group while developing my software and cloud skills through hands-on projects.
+> Ich lerne Deutsch – Schritt für Schritt.
 
-> Ich lerne Deutsch - Schritt fuer Schritt.
+## Featured project: Inventory MUC
+
+**[asset-mgmt-tool](https://github.com/exclipsee/asset-mgmt-tool)** is a web app I built to track company devices (laptops, phones and accessories). It replaces a hand-maintained Excel sheet.
+
+- **Who has what:** every device has a holder, status, location and full history, and each person has a page showing what they have, owe or gave back.
+- **Returns and buyouts:** open tasks in one list, with overdue items first.
+- **Dashboard:** key numbers and charts, and each one opens the matching list.
+- **Safe migration from Excel:** the import does a dry run first and checks its counts against the original spreadsheet. Unclear rows are flagged for review instead of being dropped.
+- **Bulk actions, duplicate-name merging and an Excel export** for day-to-day admin work.
+- **Private by design:** all data stays in a local SQLite database with automatic backups, and remote access goes over Tailscale with a password login.
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white" alt="Tailscale" />
+</p>
+
+## More projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [LM Studio chat for VS Code](https://github.com/exclipsee/python-mastery-portfolio) | A VS Code extension that adds local LM Studio models to the built-in chat and Agent Mode | JavaScript, VS Code API |
+| [Personal Finance AI](https://github.com/exclipsee/personal-finance-ai) | Imports transactions from CSV or Excel, categorizes them automatically, and syncs Excel edits back | Python, Flask, SQLite |
+| [Vehicle Fleet Performance Analysis](https://github.com/exclipsee/vehicle-fleet-performance-analysis) | An interactive dashboard for exploring fleet performance data | Python, Streamlit, Plotly |
+| [Modern C Portfolio](https://github.com/exclipsee/modern-c-portfolio) | C11 demos and a reusable library, with cross-platform CMake builds and tests | C, CMake |
 
 ## What I work with
 
 | Area | Tools and experience |
 | --- | --- |
-| Software and automation | Python, Bash, PowerShell, Git, REST APIs, scripting |
+| Software and automation | Python, Flask, SQLAlchemy, Bash, PowerShell, Git, REST APIs |
 | Cloud and platforms | Azure fundamentals, Entra ID, Intune, Linux, Windows Server, macOS, WSL |
 | Engineering foundations | Docker, CI/CD concepts, infrastructure as code, monitoring, documentation |
-| Networking | TCP/IP, DNS, DHCP, VPNs, firewalls, network diagnostics |
+| Networking | TCP/IP, DNS, DHCP, VPNs, Tailscale, firewalls, network diagnostics |
 
-## Selected projects
+## Defense sector background
 
-- [Modern C Portfolio](https://github.com/exclipsee/modern-c-portfolio) — C11 demos, a reusable library, and cross-platform CMake builds with tests.
-- [Vehicle Fleet Performance Analysis](https://github.com/exclipsee/vehicle-fleet-performance-analysis) — an interactive Python dashboard for exploring fleet performance, built with Streamlit, Pandas, and Plotly.
-- [German Tutor](https://github.com/exclipsee/multi-tool-ai-assistant) — a Python and Streamlit learning assistant with sentence feedback, practice exercises, and conversational tutoring.
+I served as a military interpreter, working with American and Ukrainian armed forces. That work taught me how modern military operations run and how today's weapon systems are used.
 
-## Defense sector perspective
+At P3 I also do some consulting work where this background is useful. I help connect technical decisions to what operations actually need, and I work across languages and teams.
 
-Before and alongside my technology work, I served as a military interpreter supporting American and Ukrainian armed forces. That experience gave me a grounded understanding of modern warfare, military operations, and how different types of weapon systems are used in today's world.
+## Current focus
 
-At my current workplace, I also contribute in a consulting capacity where this defense-sector experience is relevant. I bring context that connects technical decisions with real operational needs, clear communication, and international collaboration.
-
-## Current direction
-
-- Building a stronger foundation in software engineering and system design
-- Developing practical Azure and cloud infrastructure skills
-- Creating automation and tooling that solves real operational problems
-- Improving my German through consistent daily practice
+- Developing Inventory MUC further
+- Building a stronger base in software engineering and system design
+- Gaining hands-on Azure and cloud infrastructure experience
+- Practicing German every day
 
 ## Let's connect
 
@@ -58,5 +78,5 @@ At my current workplace, I also contribute in a consulting capacity where this d
 </div>
 
 <div align="center">
-  <img src="./assets/winter-footer.svg" width="100%" alt="Snowy footer" />
+  <img src="./assets/winter-footer.svg" width="100%" alt="Snowy winter footer with falling snowflakes" />
 </div>
