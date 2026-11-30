@@ -4,9 +4,9 @@
   <h3>IT System Administrator moving into software engineering · I build tools that fix real operational problems</h3>
 
   <p>
-    <a href="https://github.com/exclipsee"><img src="https://img.shields.io/badge/Focus-Software%20Engineering-203A43?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Focus: Software Engineering" /></a>
-    <a href="https://github.com/exclipsee"><img src="https://img.shields.io/badge/Building%20towards-Cloud%20Engineering-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Building towards: Cloud Engineering" /></a>
-    <a href="https://github.com/exclipsee"><img src="https://img.shields.io/badge/Based%20in-Germany-4B5563?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Based in Germany" /></a>
+    <img src="https://img.shields.io/badge/Focus-Software%20Engineering-203A43?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Focus: Software Engineering" />
+    <img src="https://img.shields.io/badge/Building%20towards-Cloud%20Engineering-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Building towards: Cloud Engineering" />
+    <img src="https://img.shields.io/badge/Based%20in-Germany-4B5563?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Based in Germany" />
   </p>
 </div>
 
@@ -14,7 +14,7 @@
 
 I'm an IT System Administrator at P3 Group, and I'm moving into software engineering. My background is in infrastructure, so I like to see how a system works from end to end. Most of what I build starts as a problem I ran into at work and ended up solving with code.
 
-> Ich lerne Deutsch – Schritt für Schritt.
+**Languages:** Ukrainian (native) · Russian (native) · Polish (C2) · English (C1) · German (B2)
 
 <p align="center"><img src="./assets/snow-divider-1.svg" width="100%" alt="" /></p>
 
@@ -37,8 +37,6 @@ I'm an IT System Administrator at P3 Group, and I'm moving into software enginee
   <img src="https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white" alt="Tailscale" />
 </p>
 
-<p align="center"><img src="./assets/snow-divider-2.svg" width="100%" alt="" /></p>
-
 ## More projects
 
 | Project | What it is | Stack |
@@ -48,7 +46,7 @@ I'm an IT System Administrator at P3 Group, and I'm moving into software enginee
 | [Vehicle Fleet Performance Analysis](https://github.com/exclipsee/vehicle-fleet-performance-analysis) | An interactive dashboard for exploring fleet performance data | Python, Streamlit, Plotly |
 | [Modern C Portfolio](https://github.com/exclipsee/modern-c-portfolio) | C11 demos and a reusable library, with cross-platform CMake builds and tests | C, CMake |
 
-<p align="center"><img src="./assets/snow-divider-3.svg" width="100%" alt="" /></p>
+<p align="center"><img src="./assets/snow-divider-2.svg" width="100%" alt="" /></p>
 
 ## What I work with
 
@@ -59,15 +57,13 @@ I'm an IT System Administrator at P3 Group, and I'm moving into software enginee
 | Engineering foundations | Docker, CI/CD concepts, infrastructure as code, monitoring, documentation |
 | Networking | TCP/IP, DNS, DHCP, VPNs, Tailscale, firewalls, network diagnostics |
 
-<p align="center"><img src="./assets/snow-divider-1.svg" width="100%" alt="" /></p>
-
 ## Defense sector background
 
 I served as a military interpreter, working with American and Ukrainian armed forces. That work taught me how modern military operations run and how today's weapon systems are used.
 
 At P3 I also do some consulting work where this background is useful. I help connect technical decisions to what operations actually need, and I work across languages and teams.
 
-<p align="center"><img src="./assets/snow-divider-2.svg" width="100%" alt="" /></p>
+<p align="center"><img src="./assets/snow-divider-3.svg" width="100%" alt="" /></p>
 
 ## Current focus
 
@@ -75,8 +71,6 @@ At P3 I also do some consulting work where this background is useful. I help con
 - Building a stronger base in software engineering and system design
 - Gaining hands-on Azure and cloud infrastructure experience
 - Practicing German every day
-
-<p align="center"><img src="./assets/snow-divider-3.svg" width="100%" alt="" /></p>
 
 ## Let's connect
 
