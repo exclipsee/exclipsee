@@ -1,11 +1,11 @@
 <div align="center">
   <img src="./assets/winter-header.svg" width="100%" alt="Volodymyr Minutin - animated winter banner with falling snowflakes" />
 
-  <h3>IT System Administrator moving into software engineering · I build tools that fix real operational problems</h3>
+  <h3>Software engineering with an infrastructure and cloud background · I build tools that fix real operational problems</h3>
 
   <p>
     <img src="https://img.shields.io/badge/Focus-Software%20Engineering-203A43?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Focus: Software Engineering" />
-    <img src="https://img.shields.io/badge/Building%20towards-Cloud%20Engineering-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Building towards: Cloud Engineering" />
+    <img src="https://img.shields.io/badge/Background-Infrastructure%20%26%20Cloud-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Background: Infrastructure and Cloud" />
     <img src="https://img.shields.io/badge/Based%20in-Germany-4B5563?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Based in Germany" />
   </p>
 </div>
@@ -41,7 +41,7 @@ I'm an IT System Administrator at P3 Group, and I'm moving into software enginee
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [LM Studio chat for VS Code](https://github.com/exclipsee/python-mastery-portfolio) | A VS Code extension that adds local LM Studio models to the built-in chat and Agent Mode | JavaScript, VS Code API |
+| [LM Studio chat for VS Code](https://github.com/exclipsee/lmstudio-vscode-chat) | A VS Code extension that adds local LM Studio models to the built-in chat and Agent Mode | JavaScript, VS Code API |
 | [Personal Finance AI](https://github.com/exclipsee/personal-finance-ai) | Imports transactions from CSV or Excel, categorizes them automatically, and syncs Excel edits back | Python, Flask, SQLite |
 | [Vehicle Fleet Performance Analysis](https://github.com/exclipsee/vehicle-fleet-performance-analysis) | An interactive dashboard for exploring fleet performance data | Python, Streamlit, Plotly |
 | [Modern C Portfolio](https://github.com/exclipsee/modern-c-portfolio) | C11 demos and a reusable library, with cross-platform CMake builds and tests | C, CMake |
@@ -69,7 +69,7 @@ At P3 I also do some consulting work where this background is useful. I help con
 
 - Developing Inventory MUC further
 - Building a stronger base in software engineering and system design
-- Gaining hands-on Azure and cloud infrastructure experience
+- Deepening my Azure skills so I can deploy and run what I build
 - Practicing German every day
 
 ## Let's connect
