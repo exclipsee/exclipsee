@@ -14,7 +14,17 @@
 
 I'm an IT System Administrator at P3 Group, and I'm moving into software engineering. My background is in infrastructure, so I like to see how a system works from end to end. Most of what I build starts as a problem I ran into at work and ended up solving with code.
 
-**Languages:** Ukrainian (native) · Russian (native) · Polish (C2) · English (C1) · German (B2)
+## Languages
+
+I worked as a military interpreter, and I still work across languages and teams at P3.
+
+<p>
+  <img src="https://img.shields.io/badge/Ukrainian-Native-2C5364?style=for-the-badge&labelColor=203A43" alt="Ukrainian: Native" />
+  <img src="https://img.shields.io/badge/Russian-Native-2C5364?style=for-the-badge&labelColor=203A43" alt="Russian: Native" />
+  <img src="https://img.shields.io/badge/Polish-C2-2C5364?style=for-the-badge&labelColor=203A43" alt="Polish: C2" />
+  <img src="https://img.shields.io/badge/English-C1-3E6D80?style=for-the-badge&labelColor=203A43" alt="English: C1" />
+  <img src="https://img.shields.io/badge/German-B2-5A8A9C?style=for-the-badge&labelColor=203A43" alt="German: B2" />
+</p>
 
 <p align="center"><img src="./assets/snow-divider-1.svg" width="100%" alt="" /></p>
 
