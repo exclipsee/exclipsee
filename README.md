@@ -85,12 +85,8 @@ At P3 I also do some consulting work where this background is useful. I help con
 ## Let's connect
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/volodymyr-minutin-380310364" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" />
-  </a>
-  <a href="mailto:volodymyr.minutin@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email address" />
-  </a>
+  <a href="https://www.linkedin.com/in/volodymyr-minutin-380310364"><img src="https://img.shields.io/badge/LinkedIn-Connect-0284C7?style=for-the-badge&labelColor=1E293B&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjIyIiBoZWlnaHQ9IjIyIiByeD0iMyIgZmlsbD0iI0UwRjJGRSIvPjxnIGZpbGw9IiMxRTI5M0IiPjxjaXJjbGUgY3g9IjciIGN5PSI3IiByPSIxLjkiLz48cmVjdCB4PSI1LjMiIHk9IjEwIiB3aWR0aD0iMy40IiBoZWlnaHQ9IjkiLz48cGF0aCBkPSJNMTAuOCAxMGgzLjF2MS40Yy42LTEgMS43LTEuNyAzLjItMS43IDIuMyAwIDMuMyAxLjUgMy4zIDRWMTloLTMuM3YtNC42YzAtMS4yLS40LTItMS41LTJzLTEuNi44LTEuNiAyVjE5aC0zLjJ6Ii8%2BPC9nPjwvc3ZnPg%3D%3D" alt="Connect on LinkedIn" /></a>
+  <a href="mailto:volodymyr.minutin@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-0EA5E9?style=for-the-badge&labelColor=1E293B&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMiIgeT0iNSIgd2lkdGg9IjIwIiBoZWlnaHQ9IjE0IiByeD0iMiIgZmlsbD0iI0UwRjJGRSIvPjxwYXRoIGQ9Ik0zLjUgN2w4LjUgNi4yTDIwLjUgNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMUUyOTNCIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg%3D%3D" alt="Send an email" /></a>
 </div>
 
 <div align="center">
